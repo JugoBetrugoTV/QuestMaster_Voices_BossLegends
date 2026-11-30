@@ -1,0 +1,23 @@
+## Interface: 11508, 11509, 16000, 16001, 20505, 20506, 30405, 38000, 38001, 38002, 50503, 50504
+## Title: |cFFFFD700QuestMaster|r Voices: Boss Legends
+## Notes: The stories of dungeon, raid and world bosses, read aloud by QuestMaster when you defeat them (Settings > Voice > Bosses).
+## Notes-deDE: Die Geschichten der Dungeon-, Schlachtzugs- und Weltbosse, von QuestMaster vorgelesen, wenn du sie besiegst (Einstellungen > Stimmen > Bosse).
+## Version: 1.0.1
+## Author: NEXUS.GG
+## LoadOnDemand: 1
+## Dependencies: QuestMaster
+## X-License: CC BY-SA 4.0 (narration and stories: warcraft.wiki.gg contributors, Spoken Audio: Bosses by Rusty Key); tables MIT (see LICENSE). Names: Blizzard Entertainment.
+## X-Source: SpokenBossesAudio 1.0.1
+
+Voices.lua
+Bosses.lua
+Texts_enUS.lua
+Texts_deDE.lua
+Texts_esES.lua
+Texts_esMX.lua
+Texts_frFR.lua
+Texts_ptBR.lua
+Texts_ruRU.lua
+Texts_koKR.lua
+Texts_zhCN.lua
+Texts_zhTW.lua
