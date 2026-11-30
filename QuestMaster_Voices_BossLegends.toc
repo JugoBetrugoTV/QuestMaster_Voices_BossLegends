@@ -3,6 +3,7 @@
 ## Notes: The stories of dungeon, raid and world bosses, read aloud by QuestMaster when you defeat them (Settings > Voice > Bosses).
 ## Notes-deDE: Die Geschichten der Dungeon-, Schlachtzugs- und Weltbosse, von QuestMaster vorgelesen, wenn du sie besiegst (Einstellungen > Stimmen > Bosse).
 ## Version: 1.0.1
+## X-Wago-ID: RNL4p8No
 ## Author: NEXUS.GG
 ## LoadOnDemand: 1
 ## Dependencies: QuestMaster
